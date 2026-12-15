@@ -228,7 +228,7 @@ export const FinChairs = [
   {
     title: "Dr.",
     fullName: "Atul Kumar",
-    organisation: "MNNIT Allahabad, India",
+    organisation: "MANIT Bhopal, India",
     profileImage: "/atulkumarmanit.png",
   },
 ];
