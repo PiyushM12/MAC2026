@@ -36,7 +36,7 @@ const SponsorsSection = () => {
     <div className="mt-8 p-2 mx-2 md:mx-8">
       <h1 className="font-extrabold text-4xl md:text-5xl text-center dark:text-gray-100">
         <span className="border-b-4 border-orange-500 dark:border-orange-400 px-0 md:px-8 pb-2">
-          Our <span style={{ color: "#0000FF" }}>  Sponsors</span>
+          Our Valued<span style={{ color: "#0000FF" }}>  Sponsors</span> Over The Years
         </span>
       </h1>
       <div

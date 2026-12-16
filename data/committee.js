@@ -19,9 +19,9 @@ export const honChairs = [
   },
   {
     title: "Dr.",
-    fullName: "Asad M. Madni",
-    organisation: "University of California, Los Angeles",
-    profileImage: "/asad.png",
+    fullName: "Pramod Kumar Pandey",
+    organisation: "University of California, Davis (UC Davis, USA)",
+    profileImage: "/pramod_pandey.png",
   },
   {
     title: "Dr.",

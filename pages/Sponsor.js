@@ -22,12 +22,12 @@ const Sponsor = () => {
           style={{ fontSize: "20px" }}
         >
           <p className="text-justify dark:text-gray-200">
-            On behalf of the Executive Committee of MAC 2026, it is my great pleasure to invite you to be
+            On behalf of the Executive Committee of MAC 2027, it is my great pleasure to invite you to be
             a valued sponsor at the event. We believe that your organization has the expertise and
-            resources to make a significant contribution to the success of MAC 2026. We offer a variety of
+            resources to make a significant contribution to the success of MAC 2027. We offer a variety of
             sponsorship levels, including Spotlight, Diamond, Platinum, Gold, Silver, and Start-UPs tiers.
             Each level provides unique benefits tailored to your specific marketing objectives. Looking
-            forward to see you in the MAC 2026, at MNNIT Allahabad, Uttar Pradesh, India.
+            forward to see you in the MAC 2027, at MNNIT Allahabad, Uttar Pradesh, India.
           </p>
 
           {/* ------ SPONSORSHIP TIERS SECTION ADDED HERE ------- */}
@@ -40,7 +40,7 @@ const Sponsor = () => {
             }}
           >
             <h2 className="text-center text-2xl md:text-3xl font-bold mb-6" style={{ color: "#1d4ed8" }}>
-              MAC 2026 Sponsorship Tiers & Benefits
+              MAC 2027 Sponsorship Tiers & Benefits
             </h2>
             {/* 🆕 UPDATED: Smaller, more responsive sponsors image */}
             <div className="mt-6 flex justify-center px-4">
@@ -129,7 +129,7 @@ const Sponsor = () => {
           <br />
           <br />
           <p className="text-center italic dark:text-gray-200">
-            Looking forward to seeing you in the MAC 2026, at Prayagraj.
+            Looking forward to seeing you in the MAC 2027, at Prayagraj.
           </p>
         </div>
       </div>
